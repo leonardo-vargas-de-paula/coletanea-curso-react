@@ -1,0 +1,18 @@
+[submodule "react-blog"]
+	path = react-blog-1
+	url = https://github.com/leonardo-vargas-de-paula/react-blog.git
+[submodule "react-counter"]
+	path = react-counter-2
+	url = https://github.com/leonardo-vargas-de-paula/react-counter.git
+[submodule "react-numbers"]
+	path = react-numbers-3
+	url = https://github.com/leonardo-vargas-de-paula/react-numbers.git
+[submodule "react-rgb"]
+	path = react-rgb-4
+	url = https://github.com/leonardo-vargas-de-paula/react-rgb.git
+[submodule "react-password"]
+	path = react-password-5
+	url = https://github.com/leonardo-vargas-de-paula/react-password.git
+[submodule "react-theme-switcher"]
+	path = react-theme-switcher-6
+	url = https://github.com/leonardo-vargas-de-paula/react-theme-switcher.git
